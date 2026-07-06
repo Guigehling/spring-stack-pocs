@@ -56,7 +56,7 @@ public class BeansScopesController {
                 .append(applicationBean.getId())
                 .append(" <i>(Vigora por toda a vida do ServletContext do servidor Tomcat)</i></p>");
 
-        // 6. WebSocket (Como estamos simulando via requisição HTTP normal e usando Proxy, ele gerará um ID associado ao contexto)
+        // 6. WebSocket (Simulando via requisição HTTP normal e usando Proxy, ele gerará um ID associado ao contexto)
         resultado.append("<p><b>WebSocket Bean ID:</b> ")
                 .append(webSocketBean.getId())
                 .append(" <i>(Escopo atrelado a sessões de conexões WebSocket ativas)</i></p>");
